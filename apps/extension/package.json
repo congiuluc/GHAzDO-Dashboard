@@ -12,7 +12,7 @@
   "dependencies": {
     "azure-devops-extension-api": "^4.264.0",
     "azure-devops-extension-sdk": "^4.0.2",
-    "azure-devops-ui": "^2.282.0",
+    "azure-devops-ui": "^2.283.0",
     "idb": "^8.0.0",
     "pptxgenjs": "^4.0.1",
     "react": "^18.3.1",
@@ -26,6 +26,6 @@
     "@vitejs/plugin-react": "^5.0.0",
     "jsdom": "^27.0.0",
     "tfx-cli": "^0.24.2",
-    "vite": "^8.0.0"
+    "vite": "^8.4.1"
   }
 }
